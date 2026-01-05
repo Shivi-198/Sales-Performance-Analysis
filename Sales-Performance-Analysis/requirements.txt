@@ -1,0 +1,10 @@
+pandas
+matplotlib
+openpyxl
+
+
+pandas → for data analysis
+
+matplotlib → for charts
+
+openpyxl → to read Excel files
